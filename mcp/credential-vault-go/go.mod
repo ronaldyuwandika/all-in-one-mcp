@@ -5,7 +5,7 @@ go 1.25.0
 replace github.com/ronaldyuwandika/all-in-one-mcp/pkg/secretdetect => ../../pkg/secretdetect
 
 require (
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/mark3labs/mcp-go v0.41.1
 	github.com/ronaldyuwandika/all-in-one-mcp/pkg/secretdetect v0.0.0
 	github.com/spf13/cobra v1.10.2
